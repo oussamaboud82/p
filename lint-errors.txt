@@ -1,0 +1,69 @@
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\fix.js
+  1:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\src\main\index.ts
+  69:24  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  81:24  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\src\renderer\src\App.tsx
+  12:25  error  Missing return type on function  @typescript-eslint/explicit-function-return-type
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\src\renderer\src\pages\FileConverterPage.tsx
+   21:69  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+   29:34  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+   66:48  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+   99:47  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+  108:42  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  164:47  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+  217:46  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+  224:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  250:34  error  '_file' is defined but never used         @typescript-eslint/no-unused-vars
+  250:47  error  Missing return type on function           @typescript-eslint/explicit-function-return-type
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\src\renderer\src\pages\WebsitesPage.tsx
+  25:5   error  Error: Cannot access variable before it is declared
+
+`loadWebsites` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\src\renderer\src\pages\WebsitesPage.tsx:25:5
+  23 |
+  24 |   useEffect(() => {
+> 25 |     loadWebsites()
+     |     ^^^^^^^^^^^^ `loadWebsites` accessed before it is declared
+  26 |   }, [])
+  27 |
+  28 |   const loadWebsites = async () => {
+
+C:\Users\PC-OSSAMA\.gemini\antigravity\scratch\electron-vite-react-app\src\renderer\src\pages\WebsitesPage.tsx:28:3
+  26 |   }, [])
+  27 |
+> 28 |   const loadWebsites = async () => {
+     |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |     try {
+     | ^^^^^^^^^
+> 30 |       const data = await database.getWebsites()
+     | ^^^^^^^^^
+> 31 |       setWebsites(data)
+     | ^^^^^^^^^
+> 32 |     } catch (error) {
+     | ^^^^^^^^^
+> 33 |       console.error('Error loading websites:', error)
+     | ^^^^^^^^^
+> 34 |     }
+     | ^^^^^^^^^
+> 35 |   }
+     | ^^^^ `loadWebsites` is declared here
+  36 |
+  37 |   const handleSubmit = async (e: React.FormEvent) => {
+  38 |     e.preventDefault()  react-hooks/immutability
+  28:33  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+  37:51  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+  59:41  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+  70:43  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+  81:37  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+  85:43  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+  90:24  error  Missing return type on function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/explicit-function-return-type
+
+✖ 22 problems (22 errors, 0 warnings)
+
